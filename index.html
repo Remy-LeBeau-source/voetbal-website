@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sill-vyan &amp; Naoufal — Voetbal</title>
   <meta name="description" content="Twee vrienden, één passie: voetbal. De website van Sill-vyan en Naoufal.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sill-vyan &amp; Naoufal — Voetbal">
+  <meta property="og:description" content="Twee vrienden, één passie: voetbal. Speel onze eigen voetbalspellen.">
+  <meta property="og:url" content="https://remy-lebeau-source.github.io/voetbal-website/">
+  <meta property="og:image" content="https://remy-lebeau-source.github.io/voetbal-website/img/sill-vyan-en-naoufal.jpg">
   <!-- App (PWA): installeerbaar op telefoon en computer -->
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#000000">
@@ -481,7 +486,7 @@
     .tuin-knoppen { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
     .tuin-knoppen .spel-info { margin: 0 0 0 auto; }
     .kleuren { display: inline-flex; flex-wrap: wrap; gap: 8px; padding: 4px 6px; }
-    .kleur-bal { width: 34px; height: 34px; border-radius: 50%; cursor: pointer; border: 2px solid #000;
+    .kleur-bal { width: 44px; height: 44px; border-radius: 50%; cursor: pointer; border: 2px solid #000;
                  background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.7), transparent 45%), var(--k);
                  box-shadow: 0 0 0 2px var(--rand); transition: transform .2s, box-shadow .2s; }
     .kleur-bal:hover { transform: scale(1.18) rotate(20deg); box-shadow: 0 0 0 2px var(--k); }
@@ -743,7 +748,7 @@
     .terug-knop:hover { color: var(--goud); border-color: var(--goud); }
     @media (max-width: 760px) { .terug-knop { position: static; display: inline-block; margin-top: 10px; } .spelkaart { padding: 14px; } }
     /* Menu: groepskopjes in het uitklapmenu */
-    .submenu .sub-groep { grid-column: 1 / -1; padding: 10px 14px 2px; font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--goud); }
+    .submenu .sub-groep { grid-column: 1 / -1; padding: 10px 14px 2px; font-size: .82rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--goud); }
     .submenu .sub-alles { grid-column: 1 / -1; border-bottom: 1px solid var(--rand); padding-bottom: 4px; }
     @media (max-width: 760px) { .submenu .sub-groep { padding: 14px 24px 4px; } }
 
@@ -1893,6 +1898,7 @@
     // Mobiel menu
     const hamburger = $('.hamburger'), menu = $('#menu');
     hamburger.addEventListener('click', () => hamburger.setAttribute('aria-expanded', menu.classList.toggle('open')));
+    addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { menu.classList.remove('open'); hamburger.setAttribute('aria-expanded', 'false'); hamburger.focus(); } });
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
       menu.classList.remove('open');
       hamburger.setAttribute('aria-expanded', 'false');
@@ -2312,7 +2318,10 @@
       paneel.hidden = !open;
       paneelKnop.setAttribute('aria-expanded', open);
     });
-    $('#paneelDicht').addEventListener('click', () => { paneel.hidden = true; paneelKnop.setAttribute('aria-expanded', 'false'); paneelKnop.focus(); });
+    function sluitGeluidPaneel() { paneel.hidden = true; paneelKnop.setAttribute('aria-expanded', 'false'); }
+    $('#paneelDicht').addEventListener('click', () => { sluitGeluidPaneel(); paneelKnop.focus(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !paneel.hidden) { sluitGeluidPaneel(); paneelKnop.focus(); } });
+    addEventListener('click', e => { if (!paneel.hidden && !e.target.closest('#geluidPaneel, #geluidPaneelKnop, .open-geluiden')) sluitGeluidPaneel(); });
     document.querySelectorAll('.open-geluiden').forEach(k => k.addEventListener('click', () => { paneel.hidden = false; paneelKnop.setAttribute('aria-expanded', 'true'); }));
     geluidKnoppen.forEach(k => k.addEventListener('click', () => {
       zetGeluid(!geluidAan);
@@ -6004,6 +6013,16 @@
     $('#inlogSluit').addEventListener('click', sluitInlog);
     inlogPopup.addEventListener('click', e => { if (e.target === inlogPopup) sluitInlog(); });
     addEventListener('keydown', e => { if (e.key === 'Escape' && !inlogPopup.hidden) sluitInlog(); });
+    // Tab blijft in het inlogvenster zolang het open staat
+    addEventListener('keydown', e => {
+      if (e.key !== 'Tab' || inlogPopup.hidden) return;
+      const velden = [...inlogPopup.querySelectorAll('button, input')].filter(x => x.checkVisibility() && !x.disabled);
+      const eerste = velden[0], laatste = velden[velden.length - 1];
+      const rand = e.shiftKey ? eerste : laatste;
+      if (inlogPopup.contains(document.activeElement) && document.activeElement !== rand) return;
+      e.preventDefault();
+      (e.shiftKey ? laatste : eerste).focus();
+    });
     toonAccount();
 
     document.getElementById('jaar').textContent = new Date().getFullYear();

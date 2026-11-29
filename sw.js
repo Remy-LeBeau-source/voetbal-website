@@ -1,6 +1,6 @@
 // Service worker: de app opent snel en werkt ook zonder internet.
 // Verhoog VERSIE bij elke nieuwe uitgave, dan haalt de app de nieuwe bestanden op.
-const VERSIE = 'sn-voetbal-v1';
+const VERSIE = 'sn-voetbal-v2';
 const BESTANDEN = [
   './',
   './index.html',
@@ -32,7 +32,13 @@ self.addEventListener('fetch', e => {
   if (request.mode === 'navigate') {
     e.respondWith(
       fetch(request)
-        .then(antwoord => { const kopie = antwoord.clone(); caches.open(VERSIE).then(c => c.put('./index.html', kopie)); return antwoord; })
+        .then(antwoord => {
+          // Alleen een gelukte startpagina bewaren: een foutpagina mag de app zonder internet niet vervangen
+          const pad = new URL(request.url).pathname, thuis = new URL('./', self.location).pathname;
+          const startpagina = pad === thuis || pad === thuis + 'index.html';
+          if (antwoord.ok && startpagina) { const kopie = antwoord.clone(); caches.open(VERSIE).then(c => c.put('./index.html', kopie)); }
+          return antwoord;
+        })
         .catch(() => caches.match('./index.html'))
     );
     return;
