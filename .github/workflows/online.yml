@@ -1,0 +1,57 @@
+name: Online zetten
+
+# Zet de site op GitHub Pages met het versienummer en de datum en tijd van de laatste wijziging (scripts/versie-stempel.mjs).
+# Geldt voor elke wijziging op main, ook voor wensen die Weaver op main zet. Daarna controle op de echte site.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: online
+  cancel-in-progress: false
+
+jobs:
+  online:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.uitrol.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Online kopie maken met versie, datum en tijd
+        id: stempel
+        run: |
+          mkdir _site
+          git archive HEAD | tar -x -C _site
+          rm -rf _site/.github _site/.vscode _site/.gitignore _site/tests _site/scripts
+          echo "versie=$(node scripts/versie-stempel.mjs _site)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: uitrol
+        uses: actions/deploy-pages@v4
+      - name: Controle op de echte site
+        env:
+          VERSIE: ${{ steps.stempel.outputs.versie }}
+        run: |
+          echo "Verwacht: $VERSIE"
+          nr="${VERSIE%% *}"
+          for i in $(seq 1 18); do
+            if curl -s "https://remy-lebeau-source.github.io/voetbal-website/?controle=$GITHUB_RUN_ID-$i" | grep -q ">$nr <span class=\"versie-tijd\">"; then
+              echo "Live: $VERSIE"; exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::$nr staat na 3 minuten nog niet op de echte site"; exit 1
