@@ -102,3 +102,10 @@ Then('staat op de startpagina de knop {string}', async ({ page }, naam: string) 
   await expect(knop).toBeVisible();
   await expect(knop).toHaveAttribute('href', '#wij');
 });
+
+Then('is de hoofdkop van de startpagina {string}', async ({ page }, kop: string) => {
+  const h1 = page.locator('.hero-tekst h1.kop');
+  await expect(h1).toBeVisible();
+  // De kop staat op twee regels; witruimte tussen de regels telt als één spatie
+  await expect.poll(async () => (await h1.innerText()).replace(/\s+/g, ' ').trim()).toBe(kop);
+});

@@ -52,3 +52,9 @@ Functionaliteit: Gebruik van de website en de app
     Gegeven ik ben op de startpagina van de voetbalsite
     Als ik naar het begin van de startpagina kijk
     Dan staat op de startpagina de knop "Leer ons kennen"
+
+  # Testtechniek: semantisch
+  Scenario: De hoofdkop op de startpagina is Sill-vyan & Naoufal ⚽⚽
+    Gegeven ik ben op de startpagina van de voetbalsite
+    Als ik naar het begin van de startpagina kijk
+    Dan is de hoofdkop van de startpagina "Sill-vyan & Naoufal ⚽⚽"
