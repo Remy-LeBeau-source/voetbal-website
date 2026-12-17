@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.uitrol.outputs.page_url }}
+      url: ${{ steps.uitrol.outputs.page_url || steps.uitrol2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,7 +40,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # 17 dec: deploy-pages faalde twee keer met "Fetching artifact metadata failed" vlak na het uploaden (een storing aan de kant van GitHub);
+      # een herstart hielp elke keer. Daarom één keer zelf opnieuw na 30 seconden, in plaats van een rode run die met de hand herstart moet worden.
       - id: uitrol
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wachten voor een tweede poging
+        if: steps.uitrol.outcome == 'failure'
+        run: sleep 30
+      - id: uitrol2
+        if: steps.uitrol.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Controle op de echte site
         env:
