@@ -87,3 +87,18 @@ Then('heeft de pagina een titel en een foto voor delen', async ({ page }) => {
   await expect(page.locator(`meta[property='og:title']`)).toHaveCount(1);
   await expect(page.locator(`meta[property='og:image']`)).toHaveCount(1);
 });
+
+Given('ik ben op de startpagina van de voetbalsite', async ({ page }) => {
+  await page.goto('/');
+});
+
+When('ik naar Ons verhaal scroll', async ({ page }) => {
+  await page.locator('.ons-verhaal .sectie-kop').scrollIntoViewIfNeeded();
+});
+
+Then('staat onder Ons verhaal de kop {string}', async ({ page }, kop: string) => {
+  const h2 = page.locator('.ons-verhaal .sectie-kop h2.kop');
+  await expect(h2).toHaveCount(1);
+  await expect(h2).toBeVisible();
+  await expect(h2).toHaveText(kop);
+});

@@ -46,3 +46,9 @@ Functionaliteit: Gebruik van de website en de app
   # Testtechniek: equivalentieklasse
   Scenario: Een gedeelde link toont titel en foto
     Dan heeft de pagina een titel en een foto voor delen
+
+  # Testtechniek: semantisch
+  Scenario: Onder Ons verhaal staat de kop Van schoolplein tot Champions League 🏆🏆🏆🏆
+    Gegeven ik ben op de startpagina van de voetbalsite
+    Als ik naar Ons verhaal scroll
+    Dan staat onder Ons verhaal de kop "Van schoolplein tot Champions League 🏆🏆🏆🏆"
