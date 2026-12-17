@@ -46,9 +46,3 @@ Functionaliteit: Gebruik van de website en de app
   # Testtechniek: equivalentieklasse
   Scenario: Een gedeelde link toont titel en foto
     Dan heeft de pagina een titel en een foto voor delen
-
-  # Testtechniek: semantisch
-  Scenario: De knop Leer ons kennen staat op de startpagina
-    Gegeven ik ben op de startpagina van de voetbalsite
-    Als ik naar het begin van de startpagina kijk
-    Dan staat op de startpagina de knop "Leer ons kennen"

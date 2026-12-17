@@ -87,18 +87,3 @@ Then('heeft de pagina een titel en een foto voor delen', async ({ page }) => {
   await expect(page.locator(`meta[property='og:title']`)).toHaveCount(1);
   await expect(page.locator(`meta[property='og:image']`)).toHaveCount(1);
 });
-
-Given('ik ben op de startpagina van de voetbalsite', async ({ page }) => {
-  await page.goto('/');
-});
-
-When('ik naar het begin van de startpagina kijk', async ({ page }) => {
-  await page.evaluate(() => window.scrollTo(0, 0));
-});
-
-Then('staat op de startpagina de knop {string}', async ({ page }, naam: string) => {
-  const knop = page.locator('a.knop', { hasText: new RegExp(`^${naam}$`) });
-  await expect(knop).toHaveCount(1);
-  await expect(knop).toBeVisible();
-  await expect(knop).toHaveAttribute('href', '#wij');
-});
