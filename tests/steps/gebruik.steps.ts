@@ -87,3 +87,10 @@ Then('heeft de pagina een titel en een foto voor delen', async ({ page }) => {
   await expect(page.locator(`meta[property='og:title']`)).toHaveCount(1);
   await expect(page.locator(`meta[property='og:image']`)).toHaveCount(1);
 });
+
+Then('staat bovenaan de hoofdkop {string}', async ({ page }, kop: string) => {
+  const h1 = page.locator('.hero-tekst h1.kop');
+  await expect(h1).toHaveCount(1);
+  await expect(h1).toBeVisible();
+  await expect(h1).toHaveText(kop);
+});
