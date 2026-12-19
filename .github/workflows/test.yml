@@ -22,3 +22,5 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm test
+      # Afhankelijkheden nalopen bij elke release (bouwen.md §4); een hoge melding komt als waarschuwing en op het statusbord
+      - run: npm audit --audit-level=high || echo "::warning::npm audit vond een hoge of kritieke melding"

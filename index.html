@@ -1821,7 +1821,16 @@
 
     // Opslaan werkt niet overal (privévenster), dus altijd met try/catch
     const bewaar = {
-      lees: (k, std) => { try { return JSON.parse(localStorage.getItem(k)) ?? std; } catch { return std; } },
+      // Invoer aan de poort (bouwen.md, 19-12-2026): een bewaarde waarde moet de soort van de standaard hebben, en een getal moet eindig en niet negatief zijn
+      lees: (k, std) => {
+        let w; try { w = JSON.parse(localStorage.getItem(k)); } catch { return std; }
+        const getal = x => typeof x === 'number' && Number.isFinite(x) && x >= 0;
+        if (w === null || w === undefined) return std;
+        if (std === null) return getal(w) || typeof w === 'string' ? w : std;
+        if (typeof w !== typeof std || Array.isArray(w) !== Array.isArray(std)) return std;
+        if (typeof w === 'number' && !getal(w)) return std;
+        return w;
+      },
       schrijf: (k, w) => { try { localStorage.setItem(k, JSON.stringify(w)); } catch {} },
     };
 
@@ -5975,7 +5984,8 @@
     const inlogPopup = $('#inlogPopup'), inlogKnop = $('#inlogKnop'), uitlogKnop = $('#uitlogKnop'), accountNaam = $('#accountNaam');
     const inlogNaam = $('#inlogNaam'), inlogWachtwoord = $('#inlogWachtwoord'), inlogFout = $('#inlogFout');
     function toonAccount() {
-      const naam = bewaar.lees('ingelogd', null);
+      const bewaard = bewaar.lees('ingelogd', null);
+      const naam = Object.hasOwn(GEBRUIKERS, bewaard) ? bewaard : null; // alleen een bekende gebruiker telt
       inlogKnop.hidden = !!naam;
       uitlogKnop.hidden = accountNaam.hidden = !naam;
       accountNaam.textContent = naam ? '👤 ' + naam : '';
