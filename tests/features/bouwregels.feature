@@ -40,3 +40,13 @@ Functionaliteit: Bouwregels uit bouwen.md (19-12-2026)
     Gegeven in de browser staat als ingelogde naam "indringer"
     Als ik naar de startpagina van de voetbalsite ga
     Dan ben ik niet ingelogd
+
+  # Testtechniek: grenswaarden (0, 1 en 2 labels); gevonden door de mutatieproef van 19-12-2026
+  Abstract Scenario: Het versiescript weigert een pagina zonder of met meer labels
+    Als ik een pagina met <aantal> versielabels stempel
+    Dan geeft het versiescript de fout "versielabel <aantal> keer gevonden in index.html, verwacht 1"
+
+    Voorbeelden:
+      | aantal |
+      | 0      |
+      | 2      |

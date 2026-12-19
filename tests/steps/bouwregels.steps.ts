@@ -1,6 +1,6 @@
 import { expect } from '@playwright/test';
 import { createBdd } from 'playwright-bdd';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 
 // Het script is een ES-module; de steps draaien als CommonJS. Daarom stempelt een los Node-proces alle gevallen in één keer.
 const stempelAlle = (gevallen: { html: string; versie: string; tijd: string }[]): string[] => JSON.parse(execFileSync(process.execPath, ['--input-type=module', '-e',
@@ -69,4 +69,16 @@ Then('ben ik niet ingelogd', async ({ page }) => {
   await expect(page.locator('#accountNaam')).toBeHidden();
   await expect(page.locator('#uitlogKnop')).toBeHidden();
   await expect(page.locator('#inlogKnop')).toBeVisible();
+});
+
+let stempelFout = '';
+When('ik een pagina met {int} versielabels stempel', async ({}, aantal: number) => {
+  const html = '<small class="versie">oud</small>'.repeat(aantal) + '<p>rest</p>';
+  const uit = spawnSync(process.execPath, ['--input-type=module', '-e',
+    "import { stempel } from './scripts/versie-stempel.mjs'; let d=''; process.stdin.on('data', c => d += c).on('end', () => { try { stempel(d, { versie: 'v1.0.1', tijd: '01-01-2026 00:00' }); console.log('GEEN FOUT'); } catch (e) { console.log(e.message); } });"],
+    { input: html, encoding: 'utf8' });
+  stempelFout = uit.stdout.trim();
+});
+Then('geeft het versiescript de fout {string}', async ({}, fout: string) => {
+  expect(stempelFout).toBe(fout);
 });

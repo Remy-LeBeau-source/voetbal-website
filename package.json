@@ -6,7 +6,8 @@
     "test": "bddgen && playwright test --grep-invert @zelf",
     "test:zien": "bddgen && playwright test --headed --grep-invert @zelf",
     "test:zelf": "bddgen && playwright test --headed --grep @zelf",
-    "test:rapport": "playwright show-report"
+    "test:rapport": "playwright show-report",
+    "mutatieproef": "node scripts/mutatieproef.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
