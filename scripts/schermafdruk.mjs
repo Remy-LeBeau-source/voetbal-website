@@ -56,7 +56,8 @@ for (const [scherm, opties] of Object.entries(SCHERMEN)) {
     if (!(await el.count())) { console.log(`  niet gevonden: ${sel}`); continue; }
     const bestand = path.join(map, `${naamVan(sel)}-${scherm}.png`);
     try {
-      await el.evaluate((e) => { e.scrollIntoView({ block: 'start' }); window.scrollBy(0, -72); });
+      // 'instant': de site scrolt zacht, en een tweede scroll zou de eerste afbreken
+      await el.evaluate((e) => { e.scrollIntoView({ block: 'start', behavior: 'instant' }); window.scrollBy({ top: -72, behavior: 'instant' }); });
       await page.waitForTimeout(800);
       if (heel || !selectors.length) await el.screenshot({ path: bestand, animations: 'disabled' });
       else await page.screenshot({ path: bestand, animations: 'disabled' });
