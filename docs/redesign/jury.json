@@ -1,0 +1,71 @@
+[
+ {
+  "scores": [
+   {
+    "naam": "Avondwedstrijd",
+    "score": 7,
+    "sterk": "Sfeer die bij de spellen past: een avondwedstrijd onder lichtmasten, de lampen flikkeren aan bij het laden, motjes in het lamplicht. De donkere pagina sluit naadloos aan op de donkere speelvelden. Duidelijk voor twee spelers: goud is overal Sill-vyan/speler 1 en blauw overal Naoufal/speler 2, gelijk aan wat de spellen tekenen. Beste uitleg voor een telefoon: op elk startscherm direct een regel 'Met je vinger: …', plus 'Verder spelen' en je record in elke spelrij. Voor de ouder: een eerlijke zin in het inlogvenster ('Dit is een oefen-inlog') en een pauzeknop op de lichtkrant.",
+    "zwak": "Bewust rustig en 'volwassen': de 14 spellen worden rijen van een speelschema in plaats van plaatjes, met dunne lijnen en abstracte veldtekens. Dat is netjes voor een ouder, maar nodigt een kind van 10 minder uit. Een zoekveld plus zeven filterknoppen voor 14 spellen staat tussen het kind en de spellen: op een telefoon dekt het toetsenbord het halve scherm af en 'Panenka' spelt een kind niet. De spelbalk staat op de telefoon vast onderin, precies in de duimzone waar ook de speelknoppen staan (in de huidige site onder het veld: richtknoppen, kop-knoppen, Spring, Schiet), dus 'Volgende spel' raak je per ongeluk tijdens het spelen. Alleen donker: buiten in de zon slechter leesbaar. Kleinste aanraakdoelen van de drie (44px als ondergrens, de andere twee 48px standaard)."
+   },
+   {
+    "naam": "Het Plakboek: voetbalplaatjes-album op krantenpapier",
+    "score": 8.5,
+    "sterk": "Het leukst en het meest eigen: elk kind van 10 kent voetbalplaatjes. De 14 spellen zijn plaatje 1 tot 14 met een vinkje 'gespeeld', je record erop en 'n van 14 gespeeld' erboven, dus een reden om alles te proberen. De twee jongens zijn zelf echte verzamelplaatjes met handtekening. Eén heldere regel: wat eruitziet als een plaatje (witte rand, dikke lijn, harde schaduw) kun je indrukken, en het 'plakt' zichtbaar en hoorbaar. Dikke lijnen en gele knoppen lijken op kinderspellen. Makkelijk op de telefoon: niets zweeft meer over de onderrand, de spelbalk met vorige/volgende staat bovenaan (uit de buurt van de duimen), aanraakdoelen 48px en speelknoppen 56-64px, licht papier met donkere inkt (15:1) is buiten leesbaar. Voor de ouder het rustigste geluid: geroezemoes alleen tijdens een penaltyserie, een korte neutrale toon bij een misser, en 'Probeer' laat altijd iets horen.",
+    "zwak": "Te herstellen bij het bouwen. (1) De gele hoofdknop is 'Leer ons beter kennen' en niet 'Kies een spel' (zo staat het nu ook op de site); een kind komt om te spelen. (2) Het ontwerp spreekt zichzelf tegen: de schets toont twee plaatjes naast elkaar op de telefoon, de tekst zegt één liggende kaart per rij tot 600px, dus een lange lijst. (3) Kleuren betekenen twee dingen: rood en blauw zijn zowel een groep als een speler, terwijl de spellen speler 1 in goud en speler 2 in lichtblauw tekenen. (4) 'Opnieuw', 'Reset' en 'Terug' zijn onderstreepte tekst zonder vlak; dat breekt de plaatjesregel en het is de knop die een kind het meest gebruikt. (5) 'Zo speel je' en 'Spellen' in het telefoonmenu staan dichtgeklapt, en 'Verder spelen' ontbreekt. (6) De filterrij schuift zijwaarts, waardoor 'Alleen' en 'Samen' op een telefoon buiten beeld vallen; laat hem omlopen. (7) Twee telexstroken tegen elkaar in is druk op een telefoon. (8) Donkere speelvelden in licht papier moeten op schermafdrukken worden beoordeeld; 'krant' en 'telex' zeggen een kind niets, maar storen niet."
+   },
+   {
+    "naam": "Aftrap — de speelhal van Sill-vyan & Naoufal (krijtwit, nachtblauw, één kleur: oranje)",
+    "score": 7.5,
+    "sterk": "Het snelst bij het spelen: lage hero zodat de eerste tegels al in beeld staan, 'Kies een spel' als hoofdknop op de middenstip, 'Verder spelen' direct eronder, en twee kolommen grote tegels op de telefoon met je record als gouden chip. De onderbalk maakt elke hoofdplek één duimtik, zoals kinderen van apps kennen. Eén kleurregel die een kind snapt: oranje is drukken, goud is record, blauw is speler 2. Geluid en 'opnieuw' zitten in de spelbalk van elk spel. Licht of donker volgt het toestel, handig 's avonds en buiten.",
+    "zwak": "Het minst leuk: krijtwit met één veldlijn als enige versiering en bijna alles staat stil (kaarten draaien niet meer, niets verschijnt). Het oogt als een nette app en niet als iets van twee jongens; een kind van 10 zegt hier geen 'wow', en de vraag was een hele nieuwe look. Op de telefoon drie balken tegelijk (kop 56, spelbalk 56, onderbalk 64 plus veilige rand: ongeveer 200px weg), en de onderbalk blijft tijdens het spelen staan onder de speelknoppen: een misser met de duim springt weg uit het spel; hij wijkt alleen in liggende stand. Voor de ouder: het geroezemoes loopt zolang een stadionspel in beeld is (het lawaai bij voorbij scrollen), en de inlogzin belooft 'je naam bij je records', wat nog niet bestaat. Bouwrisico: de pagina-volgorde verandert (keuze van Remy, groter verschil met Weaver), twee thema's is dubbel nakijken, en de omgekeerde namen (--wit wordt inkt, --zwart wordt licht) geven kans op een onleesbare plek."
+   }
+  ],
+  "winnaar": "Het Plakboek: voetbalplaatjes-album op krantenpapier",
+  "overnemen_van_anderen": [
+   "Uit Avondwedstrijd en Aftrap: 'Kies een spel' wordt de gele hoofdknop in de hero en 'Leer ons beter kennen' de tweede knop. Een kind komt om te spelen.",
+   "Uit Aftrap en Avondwedstrijd: een strook 'Verder spelen: <spel>' direct onder de hero, één tik terug in het laatst gespeelde spel. Alleen een bekend spel-id accepteren, met een misbruiktest.",
+   "Uit Aftrap: twee plaatjes naast elkaar op de telefoon (2 kolommen, minstens 156px breed) in plaats van één liggende kaart per rij. Dat lost de tegenspraak in het Plakboek op, oogt als een echt albumblad en halveert het scrollen.",
+   "Uit Avondwedstrijd: op elk startscherm direct zichtbaar één regel 'Met je vinger: …' (ook bij Schietwand), niet alleen in een uitklapbare 'Zo speel je'. Op een aanraakscherm de toetsenregel weglaten.",
+   "Uit Avondwedstrijd: vaste clubkleuren per jongen, gelijk aan wat de spellen tekenen (goud = Sill-vyan/speler 1, blauw = Naoufal/speler 2), op spelerskaart, uitslagenbalk en speelknoppen. Geef de vier groepen daarnaast het veldteken per groep (doel, muurtje, bal, middenstip), zodat een kleur nooit zowel een groep als een speler betekent.",
+   "Uit Aftrap: 'Opnieuw' als echte knop op een vaste plek in de spelbalk, naast geluid, en niet als onderstreepte tekst. Na Start is dit de knop die een kind het meest gebruikt.",
+   "Uit Aftrap en Avondwedstrijd: het telefoonmenu begint met 'Al onze spellen' en toont de vier groepen meteen (eerste groep open), in plaats van 'Spellen' als derde regel en dichtgeklapt.",
+   "Uit Avondwedstrijd: een pauzeknop van 44px op de telexstrook ('Lichtkrant stilzetten' / 'Lichtkrant laten lopen') en op de telefoon maar één strook; de tweede, tegen de richting in, verbergen.",
+   "Voor de ouder, uit Avondwedstrijd: de eerlijke zin in het inlogvenster ('Dit is een oefen-inlog. Je naam staat daarna bovenaan.'). Uit Aftrap: de installeer-pop-up hoogstens één keer en pas bij het tweede bezoek, en het standaardvolume op 70.",
+   "Uit Avondwedstrijd, onder voorwaarde: het filter 'Werkt met je vinger'. Alleen bouwen als bij het nalopen blijkt dat niet alle 14 spellen met de vinger werken; de kaarten hebben daar nu geen label voor (wel '1 speler', '2 spelers', 'of computer'), dus het vraagt een controle per spel op een telefoon. Werken ze allemaal, dan weglaten."
+  ]
+ },
+ {
+  "scores": [
+   {
+    "naam": "Avondwedstrijd",
+    "score": 7,
+    "sterk": "Past het best bij wat vastligt: de spellen tekenen zelf een avondstadion (nachtblauw, gras, goud), dus de pagina wordt het stadion eromheen. Strengste betekenissysteem: één accent (oranje), goud en blauw als clubkleur van de twee jongens (staat al zo in index.html: Sill-vyan #f5c542, Naoufal #35c6ff), kalklijnen als structuur, drie afrondingen met elk een taak. Enige ontwerp met eigen beeldtaal in plaats van alleen emoji: vier veldtekens (doel, muurtje, bal, middenstip) die in menu, overzicht, band en spelbalk terugkomen. 'Lichtmasten aan' is een echt openingsmoment en het stof wordt motjes in het lamplicht.",
+    "zwak": "Minst een hele nieuwe look: de site is nu zwart met goud en blijft donker met één fel accent, het bekende beeld van een sport-app. Het ene opvallende ding is zoals gespecificeerd bijna onzichtbaar: de mastschaduw is zwart op 28% op een bijna zwart vlak, hooguit 1,1:1 (berekend, niet gerenderd); op donker toon je hoogte met een lichter vlak. De lichtbundels staan op 10% en alleen in de hero; daarna is de pagina vlak en sober. De nachtkleur is blauwgroen zwart (#081418), de speelvelden zijn marineblauw (#0d1733, #050817): twee soorten donker naast elkaar. Het speelschema toont 14 rijen met vier verschillende tekens; het eigen icoon per spel verdwijnt, terwijl een kind op plaatje kiest. De fotosectie is niet uitgewerkt."
+   },
+   {
+    "naam": "Het Plakboek: voetbalplaatjes-album op krantenpapier",
+    "score": 8,
+    "sterk": "Het enige ontwerp dat in één oogopslag een andere site is: van zwart met goud naar geel albumpapier met drukinkt. De metafoor komt uit het onderwerp en de doelgroep en stuurt meer dan de opmaak: plaatje 1 tot 14 in vier albumbladen, 'n van 14 gespeeld', de rug van een plaatje als memorykaart, de spelerskaart als verzamelkaart met handtekening. Het plakken zit in beeld, beweging en geluid tegelijk (indrukken, het laadmoment, het geluid 'plak'). De donkere speelvelden krijgen een reden: de foto op het plaatje, in een witte stansrand; geel en inkt liggen dicht bij het goud en nachtblauw van de spellen. Meest af: ook de uitgeschakelde knop, de standklassen, memory, vier op een rij, fotosectie en citaat zijn uitgewerkt.",
+    "zwak": "Crèmegeel vlak, zwarte lijn van 3px, harde schaduw van 4px en een gele knop is ook het standaardpakket van neo-brutalisme; stansrand, nummers, plakband en albumbladen zijn dus de kern en geen versiering. Elke inkt heeft te veel taken: blauw is groep, speler 2, link en focusring; rood is groep, speler 1, fout en de '&'; geel is hoofdknop, groep, markeerstreep en scorecijfers. Speler 1 wordt rood terwijl de spellen Sill-vyan goud tonen. Veel sierdingen tegelijk (stippenraster, plakband, markeerstreep onder elke kop, etiketten, tabbladen, stempel). Het beeld op een plaatje is een systeem-emoji buiten de vier inkten. Scheefstand: het concept zegt elk plaatje, de componenten alleen de foto's. Hoofdknop in de hero is 'Leer ons beter kennen' in plaats van 'Kies een spel'. Geldt voor alle drie: de kopletter verschilt per toestel, dus het sterkste beeldmerk ligt niet vast; één kopletter als bestand in de eigen repo en in de cache van sw.js lost dat op zonder ander domein."
+   },
+   {
+    "naam": "Aftrap — de speelhal van Sill-vyan & Naoufal (krijtwit, nachtblauw, één kleur: oranje)",
+    "score": 6,
+    "sterk": "Rustig en helder, met de strengste kleurbetekenis: oranje is alleen 'hier druk je of hier ben je', goud alleen record, blauw alleen speler 2. De aftrap-hero is de beste losse beeldvondst van de drie: foto in de middencirkel, de knop op de middenstip. Nachtblauw #0D1733 is letterlijk de achtergrond van de speelveldhouder en het stadion in de code, dus de spellen passen zonder aanpassing. Elk spel houdt een eigen beeldvlak op de tegel, met het record als gouden chip.",
+    "zwak": "Dit is het sjabloon: gebroken wit vlak, witte kaarten met hoeken van 20px en zachte schaduw, chips met een tint, onderbalk met een pil achter het pictogram, bladen van onderen, schakelaar Licht/Donker. Haal de krijtcirkel weg en het is een willekeurige app. De identiteit hangt aan twee achtergrondlijnen; na de hero is er niets eigens meer. De foto van de twee jongens, het hart van de site, krimpt tot een ronde uitsnede van hoogstens 280px uit een liggende foto van 1402 bij 1122. Kleinste hoofdkop van de drie (36 tot 72px tegen ongeveer 50 tot 112px). Twee thema's geeft geen eigen gezicht en dubbel nakijkwerk; op het lichte vlak worden de bestaande gouden en lichtblauwe spelersnamen onleesbaar tenzij de scorebalk donker blijft. Fotosectie ook hier niet uitgewerkt."
+   }
+  ],
+  "winnaar": "Het Plakboek: voetbalplaatjes-album op krantenpapier",
+  "overnemen_van_anderen": [
+   "Avondwedstrijd: vaste spelerskleuren gelijk aan de spellen, Sill-vyan goud en Naoufal lichtblauw (#35c6ff), op spelerskaart, verhaalblok, uitslagenbalk, knoppen van speler 2 en confetti. Niet rood en donkerblauw: in index.html staan de namen al in goud en lichtblauw.",
+   "Aftrap: één taak per kleur. Focusring en links in inkt in plaats van blauw; goud alleen voor record, in het album als het ene glimplaatje (de enige plek waar glans mag), op het plaatje en rechts in de uitslagenbalk.",
+   "Avondwedstrijd: eigen getekende veldtekens per groep (doel, muurtje, bal, middenstip) als pictogram in één inkt op tabblad, plaatje, groepsband, menu en spelbalk. Dat geeft het album eigen beeld naast de emoji en maakt de groep herkenbaar zonder kleur.",
+   "Aftrap: het beeldvlak van elk plaatje in het nachtblauw van de speelvelden (#0D1733) met het eigen icoon van het spel groot erin, de groepskleur alleen als rand of tabblad. Dan is het plaatje in het overzicht hetzelfde fotovlak als het speelveld eronder en wordt licht papier met donkere spellen een bewuste lijn.",
+   "Avondwedstrijd en Aftrap: 'Verder spelen: <spel>' bovenaan het overzicht, in albumtaal het laatst gespeelde plaatje bovenop. Het Plakboek heeft dit niet.",
+   "Avondwedstrijd: één lichtkrantregel met een pauzeknop in plaats van twee stroken in tegenrichting; rustiger beeld en te stoppen zonder muis.",
+   "Avondwedstrijd: de spelbalk op de telefoon vast onderin in de duimzone (met safe-area) in plaats van plakkend onder de kop; anders staat er 112px aan balken boven een speelveld.",
+   "Avondwedstrijd en Aftrap: 'Kies een spel' als hoofdknop in de hero.",
+   "Aftrap: canvas-tekst op gemeten breedte laten passen (ctx.measureText) in plaats van een vaste factor; in een album met strakke kaders valt tekst buiten zijn vak meteen op."
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voorproef drie looks</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,"Segoe UI",Roboto,sans-serif;background:#222;padding:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.kop{font-family:Bahnschrift,"Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;font-stretch:75%;font-weight:700;text-transform:uppercase;line-height:.95}
+.paneel{border-radius:14px;overflow:hidden;padding:26px 22px;min-height:560px;display:flex;flex-direction:column;gap:16px}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+h2.kop{font-size:52px}
+.knop{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;font-weight:800;font-size:16px;border-radius:999px;text-decoration:none}
+.rij{display:flex;gap:10px;flex-wrap:wrap}.tegels{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:auto}
+.tegel{padding:14px;min-height:112px;display:flex;flex-direction:column;justify-content:space-between;font-weight:800}
+.tegel .kop{font-size:22px}.klein{font-size:12px;font-weight:600;opacity:.85}.naam{font-size:13px;font-weight:700;opacity:.7}
+/* 1 Plakboek */
+.p{background:#FBF6E4;color:#17202E}.p .label{color:#B92A18}.p h2 span{color:#1F4FBF}
+.p .knop.vol{background:#FFC933;color:#17202E;border:3px solid #17202E;border-radius:10px;box-shadow:4px 4px 0 #17202E}
+.p .knop.rand{background:#fff;color:#17202E;border:3px solid #17202E;border-radius:10px;box-shadow:4px 4px 0 #17202E}
+.p .tegel{background:#fff;border:3px solid #17202E;border-radius:12px;box-shadow:5px 5px 0 #17202E;outline:6px solid #fff;outline-offset:-9px}
+.p .tegel:nth-child(1){border-top:12px solid #B92A18}.p .tegel:nth-child(2){border-top:12px solid #1F4FBF}.p .tegel:nth-child(3){border-top:12px solid #0B6E38}.p .tegel:nth-child(4){border-top:12px solid #FFC933}
+.p .nr{background:#17202E;color:#FFC933;border-radius:6px;padding:1px 7px;font-size:12px;align-self:flex-start}
+/* 2 Avondwedstrijd */
+.a{background:radial-gradient(120% 70% at 85% 0%,#1c3742 0,#081418 60%);color:#f3f6ef}.a .label{color:#ff8a3d}.a h2 span{color:#ff8a3d}
+.a .knop.vol{background:#ff8a3d;color:#081418}.a .knop.rand{border:2px solid #6f8a86;color:#f3f6ef}
+.a .tegel{background:#142a33;border:1px solid rgb(243 246 239/.14);border-radius:14px}.a .tegel .klein{color:#a9bab6}
+.a .tegel:nth-child(odd){box-shadow:inset 4px 0 #e0b84a}.a .tegel:nth-child(even){box-shadow:inset 4px 0 #4a8fe0}
+/* 3 Aftrap */
+.f{background:#F3F6F1;color:#0D1733}.f .hero{background:#0D1733;color:#F3F6F1;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.f .hero:after{content:"";position:absolute;right:-60px;top:-60px;width:190px;height:190px;border:2px solid rgb(243 246 241/.18);border-radius:50%}
+.f .label{color:#FF9A4D}.f h2 span{color:#FF7A1A}.f .knop.vol{background:#FF7A1A;color:#0D1733}.f .knop.rand{border:2px solid #6E7A8C;color:#F3F6F1}
+.f .tegel{background:#fff;border:1px solid #D5DCD3;border-radius:16px;box-shadow:0 2px 8px rgb(13 23 51/.08)}.f .tegel .klein{color:#46526B}
+.f .ico{width:34px;height:34px;border-radius:10px;background:#FFE8D6;display:grid;place-items:center}
+.titel{color:#fff;font:700 15px system-ui;margin:-4px 0 4px}
+</style></head><body>
+<div><p class="titel">1 · Het Plakboek (jury tot nu toe: winnaar, 8,5)</p><section class="paneel p" id="plakboek">
+<p class="label">Twee vrienden · één grote passie</p><h2 class="kop">Sill-vyan<br><span>&amp;</span> Naoufal! ⚽⚽⚽⚽⚽</h2>
+<p>Wij houden allebei van voetbal. Dit is onze eigen website.</p><div class="rij"><a class="knop vol">🎮 Kies een spel</a><a class="knop rand">Leer ons beter kennen</a></div>
+<div class="tegels"><div class="tegel"><span class="nr">1</span><span class="kop">Penalty</span><span class="klein">Schieten · Record 4/5</span></div><div class="tegel"><span class="nr">5</span><span class="kop">Keeper</span><span class="klein">Verdedigen</span></div><div class="tegel"><span class="nr">8</span><span class="kop">Hooghouden</span><span class="klein">Balbeheersing</span></div><div class="tegel"><span class="nr">13</span><span class="kop">Memory</span><span class="klein">Samen spelen</span></div></div></section></div>
+<div><p class="titel">2 · Avondwedstrijd (7)</p><section class="paneel a" id="avond">
+<p class="label">Twee vrienden · één grote passie</p><h2 class="kop">Sill-vyan<br><span>&amp;</span> Naoufal! ⚽⚽⚽⚽⚽</h2>
+<p>Wij houden allebei van voetbal. Dit is onze eigen website.</p><div class="rij"><a class="knop vol">🎮 Kies een spel</a><a class="knop rand">Leer ons beter kennen</a></div>
+<div class="tegels"><div class="tegel"><span class="kop">Penalty</span><span class="klein">Schieten · Record 4/5</span></div><div class="tegel"><span class="kop">Keeper</span><span class="klein">Verdedigen</span></div><div class="tegel"><span class="kop">Hooghouden</span><span class="klein">Balbeheersing</span></div><div class="tegel"><span class="kop">Memory</span><span class="klein">Samen spelen</span></div></div></section></div>
+<div><p class="titel">3 · Aftrap, speelhal (7,5)</p><section class="paneel f" id="aftrap"><div class="hero">
+<p class="label">Twee vrienden · één grote passie</p><h2 class="kop">Sill-vyan<br><span>&amp;</span> Naoufal! ⚽⚽⚽⚽⚽</h2>
+<div class="rij"><a class="knop vol">🎮 Kies een spel</a><a class="knop rand">Leer ons beter kennen</a></div></div>
+<div class="tegels"><div class="tegel"><span class="ico">🥅</span><span class="kop">Penalty</span><span class="klein">Schieten · Record 4/5</span></div><div class="tegel"><span class="ico">🧤</span><span class="kop">Keeper</span><span class="klein">Verdedigen</span></div><div class="tegel"><span class="ico">⚽</span><span class="kop">Hooghouden</span><span class="klein">Balbeheersing</span></div><div class="tegel"><span class="ico">🧠</span><span class="kop">Memory</span><span class="klein">Samen spelen</span></div></div></section></div>
+</body></html>
