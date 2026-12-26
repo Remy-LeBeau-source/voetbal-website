@@ -2,6 +2,11 @@
 
 Eén plek voor de besluiten over hoe deze site gebouwd wordt (bouwen.md §1.9). Nieuwste bovenaan.
 
+## 26-12-2026 – Datum en tijd bij elk bericht
+- **Elk bericht aan Remy-LeBeau begint met de datum en de tijd**, bijvoorbeeld `26 december 2026, 14:45`, ook een tussenbericht. Geldt voor elke assistent die aan deze repo werkt.
+- Nederlandse tijd, gelezen van de klok en niet gegokt: `date` op de laptop, `TZ=Europe/Amsterdam date` in een cloudsessie (die loopt op UTC).
+- Geldt niet voor uitvoer die een script leest, zoals een testcase of JSON.
+
 ## 19-12-2026 – Toets aan bouwen.md
 - **De site heeft geen server en geen database.** Daarom zijn deze regels niet van toepassing: rechten per route op de server, logboek bij geld/akkoord/rechten, één keer uitvoeren met een UNIQUE-sleutel, migraties, droog meedraaien van automatisering naar buiten. Komt er ooit een server, dan gelden ze meteen.
 - **Statussen:** de spellen hebben alleen korte spelstanden (bezig, klaar); er is geen status met een vaste volgorde die bewaard wordt. Geen overgangstabel nodig.
