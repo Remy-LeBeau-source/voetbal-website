@@ -48,6 +48,6 @@ Functionaliteit: Gebruik van de website en de app
     Dan heeft de pagina een titel en een foto voor delen
 
   # Testtechniek: semantisch
-  Scenario: De hoofdkop is Ryan & Mona! met vijf voetballen
+  Scenario: De hoofdkop is Sill-vyan & Naoufal! met vijf voetballen
     Als ik naar de startpagina van de voetbalsite ga
-    Dan staat bovenaan de hoofdkop "Ryan & Mona! ⚽⚽⚽⚽⚽"
+    Dan staat bovenaan de hoofdkop "Sill-vyan & Naoufal! ⚽⚽⚽⚽⚽"
